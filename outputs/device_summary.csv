@@ -1,0 +1,4 @@
+device,sessions,cart_adds,purchases,revenue,conversion_rate_pct,cart_to_purchase_pct,avg_order_value
+Desktop,2150,667,301,124528.41,14.0,45.13,413.72
+Mobile,3448,834,262,111622.56,7.6,31.41,426.04
+Tablet,402,90,29,12333.39,7.21,32.22,425.29

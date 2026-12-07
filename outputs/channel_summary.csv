@@ -1,0 +1,7 @@
+channel,sessions,cart_adds,purchases,revenue,conversion_rate_pct,cart_to_purchase_pct,avg_order_value
+Direct,703,245,91,37890.72,12.94,37.14,416.38
+Email,747,264,94,39763.27,12.58,35.61,423.01
+Referral,450,118,52,21820.86,11.56,44.07,419.63
+Organic Search,1711,471,166,69430.5,9.7,35.24,418.26
+Paid Ads,1301,295,115,48321.46,8.84,38.98,420.19
+Social Media,1088,198,74,31257.55,6.8,37.37,422.4
